@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Verbes opposés — Карточки антонимов (французский)</title>
+  <title>Gegensätzliche Verben — Карточки антонимов</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 
@@ -13,7 +13,7 @@
     <!-- Верхний баннер -->
     <header class="top-banner">
       <span class="banner-rays left"></span>
-      <h1>Verbes <span class="highlight-yellow">opposés</span></h1>
+      <h1>Gegensätzliche <span class="highlight-yellow">Wörter</span></h1>
       <span class="banner-rays right"></span>
     </header>
 
@@ -30,7 +30,7 @@
           aria-label="Номер карточки"
           title="Введите номер карточки и нажмите Enter"
         />
-        <span id="counter-suffix">из 25</span>
+        <span id="counter-suffix">из 219</span>
       </div>
       <span class="hint-text" id="hint-text">Нажмите на голубую плашку со словом, чтобы перевернуть карточку ↔</span>
     </div>
@@ -40,21 +40,21 @@
       <div class="card" id="flashcard">
         <div class="card-inner">
 
-          <!-- ЛИЦЕВАЯ СТОРОНА (Глагол 1) -->
+          <!-- ЛИЦЕВАЯ СТОРОНА (Слово 1) -->
           <div class="card-face card-front">
             <div class="card-header" id="header-front" title="Нажмите, чтобы перевернуть карточку">
-              <span class="level-badge level-a1" id="level-badge-front">A1</span>
-              <div class="fr-verb" id="front-fr-verb">venir</div>
+              <span class="level-badge level-a2" id="level-badge-front">A2</span>
+              <div class="de-verb" id="front-de-verb">schreiben</div>
               <button type="button" class="speak-btn" id="speak-front" title="Озвучить слово, перевод и пример">
-                🔊 <span class="speak-label">FR/RU</span>
+                🔊 <span class="speak-label">DE/RU</span>
               </button>
             </div>
 
             <div class="card-body">
-              <!-- Французский блок (сверху) -->
-              <div class="fr-section">
-                <p class="fr-sentence" id="front-fr-sentence">
-                  Je <span class="verb-red">viens</span> à la maison.
+              <!-- Немецкий блок (сверху) -->
+              <div class="de-section">
+                <p class="de-sentence" id="front-de-sentence">
+                  Ich <span class="verb-red">schreibe</span> das Wort mit einem Bleistift.
                 </p>
               </div>
 
@@ -62,8 +62,8 @@
 
               <!-- Русский блок (по центру) -->
               <div class="ru-section">
-                <div class="ru-verb" id="front-ru-verb">приходить</div>
-                <p class="ru-sentence" id="front-ru-sentence">Я прихожу домой.</p>
+                <div class="ru-verb" id="front-ru-verb">писать</div>
+                <p class="ru-sentence" id="front-ru-sentence">Я пишу слово карандашом.</p>
               </div>
 
               <!-- Чекбокс «Сложное слово» внизу карточки -->
@@ -76,21 +76,21 @@
             </div>
           </div>
 
-          <!-- ОБРАТНАЯ СТОРОНА (Противоположный глагол 2) -->
+          <!-- ОБРАТНАЯ СТОРОНА (Противоположное слово 2) -->
           <div class="card-face card-back">
             <div class="card-header" id="header-back" title="Нажмите, чтобы перевернуть обратно">
-              <span class="level-badge level-a1" id="level-badge-back">A1</span>
-              <div class="fr-verb" id="back-fr-verb">partir</div>
+              <span class="level-badge level-a2" id="level-badge-back">A2</span>
+              <div class="de-verb" id="back-de-verb">ausradieren</div>
               <button type="button" class="speak-btn" id="speak-back" title="Озвучить слово, перевод и пример">
-                🔊 <span class="speak-label">FR/RU</span>
+                🔊 <span class="speak-label">DE/RU</span>
               </button>
             </div>
 
             <div class="card-body">
-              <!-- Французский блок (сверху) -->
-              <div class="fr-section">
-                <p class="fr-sentence" id="back-fr-sentence">
-                  Je <span class="verb-red">pars</span> de la maison.
+              <!-- Немецкий блок (сверху) -->
+              <div class="de-section">
+                <p class="de-sentence" id="back-de-sentence">
+                  Ich <span class="verb-red">radiere</span> das Wort <span class="verb-red">aus</span>.
                 </p>
               </div>
 
@@ -98,8 +98,8 @@
 
               <!-- Русский блок (по центру) -->
               <div class="ru-section">
-                <div class="ru-verb" id="back-ru-verb">уходить / уезжать</div>
-                <p class="ru-sentence" id="back-ru-sentence">Я ухожу из дома.</p>
+                <div class="ru-verb" id="back-ru-verb">стирать (ластиком)</div>
+                <p class="ru-sentence" id="back-ru-sentence">Я стираю слово.</p>
               </div>
 
               <!-- Чекбокс «Сложное слово» внизу карточки -->
@@ -126,7 +126,7 @@
     </div>
   </div>
 
-  <script src="antonymsfrdb.js"></script>
+  <script src="antonyms_db.js"></script>
   <script src="script.js"></script>
 </body>
 
