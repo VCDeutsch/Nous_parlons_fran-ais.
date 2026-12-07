@@ -1,397 +1,14 @@
-// Встроенная база противоположных французских глаголов (Verbes opposés)
-const antonymsFrDatabase = [
-  {
-    level: "A1",
-    front: {
-      fr: "venir",
-      ru: "приходить",
-      frSentence: 'Je <span class="verb-red">viens</span> à la maison.',
-      ruSentence: "Я прихожу домой.",
-    },
-    back: {
-      fr: "partir",
-      ru: "уходить / уезжать",
-      frSentence: 'Je <span class="verb-red">pars</span> de la maison.',
-      ruSentence: "Я ухожу из дома.",
-    },
-  },
-  {
-    level: "A1",
-    front: {
-      fr: "donner",
-      ru: "давать",
-      frSentence: 'Je te <span class="verb-red">donne</span> le livre.',
-      ruSentence: "Я даю тебе книгу.",
-    },
-    back: {
-      fr: "prendre",
-      ru: "брать",
-      frSentence: 'Je <span class="verb-red">prends</span> le livre.',
-      ruSentence: "Я беру книгу.",
-    },
-  },
-  {
-    level: "A1",
-    front: {
-      fr: "ouvrir",
-      ru: "открывать",
-      frSentence: 'J\'<span class="verb-red">ouvre</span> la porte.',
-      ruSentence: "Я открываю дверь.",
-    },
-    back: {
-      fr: "fermer",
-      ru: "закрывать",
-      frSentence: 'Je <span class="verb-red">ferme</span> la porte.',
-      ruSentence: "Я закрываю дверь.",
-    },
-  },
-  {
-    level: "A1",
-    front: {
-      fr: "commencer",
-      ru: "начинать",
-      frSentence: 'Nous <span class="verb-red">commençons</span> le cours.',
-      ruSentence: "Мы начинаем урок.",
-    },
-    back: {
-      fr: "finir",
-      ru: "заканчивать",
-      frSentence: 'Nous <span class="verb-red">finissons</span> le cours.',
-      ruSentence: "Мы заканчиваем урок.",
-    },
-  },
-  {
-    level: "A1",
-    front: {
-      fr: "acheter",
-      ru: "покупать",
-      frSentence: 'J\'<span class="verb-red">achète</span> un vélo.',
-      ruSentence: "Я покупаю велосипед.",
-    },
-    back: {
-      fr: "vendre",
-      ru: "продавать",
-      frSentence: 'Je <span class="verb-red">vends</span> mon vélo.',
-      ruSentence: "Я продаю свой велосипед.",
-    },
-  },
-  {
-    level: "A1",
-    front: {
-      fr: "aimer",
-      ru: "любить / нравиться",
-      frSentence: 'J\'<span class="verb-red">aime</span> ce film.',
-      ruSentence: "Мне нравится этот фильм.",
-    },
-    back: {
-      fr: "détester",
-      ru: "ненавидеть",
-      frSentence: 'Je <span class="verb-red">déteste</span> ce film.',
-      ruSentence: "Я ненавижу этот фильм.",
-    },
-  },
-  {
-    level: "A1",
-    front: {
-      fr: "arriver",
-      ru: "прибывать / приезжать",
-      frSentence: 'Le train <span class="verb-red">arrive</span> à l\'heure.',
-      ruSentence: "Поезд прибывает вовремя.",
-    },
-    back: {
-      fr: "partir",
-      ru: "отправляться / уезжать",
-      frSentence: 'Le train <span class="verb-red">part</span> maintenant.',
-      ruSentence: "Поезд отправляется сейчас.",
-    },
-  },
-  {
-    level: "A1",
-    front: {
-      fr: "monter",
-      ru: "подниматься",
-      frSentence: 'Je <span class="verb-red">monte</span> l\'escalier.',
-      ruSentence: "Я поднимаюсь по лестнице.",
-    },
-    back: {
-      fr: "descendre",
-      ru: "спускаться",
-      frSentence: 'Je <span class="verb-red">descends</span> l\'escalier.',
-      ruSentence: "Я спускаюсь по лестнице.",
-    },
-  },
-  {
-    level: "A1",
-    front: {
-      fr: "entrer",
-      ru: "входить",
-      frSentence: 'J\'<span class="verb-red">entre</span> dans la pièce.',
-      ruSentence: "Я вхожу в комнату.",
-    },
-    back: {
-      fr: "sortir",
-      ru: "выходить",
-      frSentence: 'Je <span class="verb-red">sors</span> de la pièce.',
-      ruSentence: "Я выхожу из комнаты.",
-    },
-  },
-  {
-    level: "A1",
-    front: {
-      fr: "gagner",
-      ru: "выигрывать",
-      frSentence: 'Nous <span class="verb-red">gagnons</span> le match.',
-      ruSentence: "Мы выигрываем матч.",
-    },
-    back: {
-      fr: "perdre",
-      ru: "проигрывать / терять",
-      frSentence: 'Nous <span class="verb-red">perdons</span> le match.',
-      ruSentence: "Мы проигрываем матч.",
-    },
-  },
-  {
-    level: "A2",
-    front: {
-      fr: "allumer",
-      ru: "включать (свет/прибор)",
-      frSentence: 'J\'<span class="verb-red">allume</span> la lumière.',
-      ruSentence: "Я включаю свет.",
-    },
-    back: {
-      fr: "éteindre",
-      ru: "выключать",
-      frSentence: 'J\'<span class="verb-red">éteins</span> la lumière.',
-      ruSentence: "Я выключаю свет.",
-    },
-  },
-  {
-    level: "A2",
-    front: {
-      fr: "s'asseoir",
-      ru: "садиться",
-      frSentence: 'Je m\'<span class="verb-red">assieds</span> sur la chaise.',
-      ruSentence: "Я сажусь на стул.",
-    },
-    back: {
-      fr: "se lever",
-      ru: "вставать",
-      frSentence: 'Je me <span class="verb-red">lève</span> tôt.',
-      ruSentence: "Я встаю рано.",
-    },
-  },
-  {
-    level: "A2",
-    front: {
-      fr: "s'endormir",
-      ru: "засыпать",
-      frSentence: 'Le bébé <span class="verb-red">s\'endort</span> vite.',
-      ruSentence: "Малыш быстро засыпает.",
-    },
-    back: {
-      fr: "se réveiller",
-      ru: "просыпаться",
-      frSentence: 'Le bébé se <span class="verb-red">réveille</span>.',
-      ruSentence: "Малыш просыпается.",
-    },
-  },
-  {
-    level: "A2",
-    front: {
-      fr: "s'habiller",
-      ru: "одеваться",
-      frSentence: 'Je m\'<span class="verb-red">habille</span> chaudement.',
-      ruSentence: "Я одеваюсь тепло.",
-    },
-    back: {
-      fr: "se déshabiller",
-      ru: "раздеваться",
-      frSentence:
-        'Je me <span class="verb-red">déshabille</span> avant de dormir.',
-      ruSentence: "Я раздеваюсь перед сном.",
-    },
-  },
-  {
-    level: "A2",
-    front: {
-      fr: "remplir",
-      ru: "наполнять",
-      frSentence: 'Je <span class="verb-red">remplis</span> la bouteille.',
-      ruSentence: "Я наполняю бутылку.",
-    },
-    back: {
-      fr: "vider",
-      ru: "опустошать / выливать",
-      frSentence: 'Je <span class="verb-red">vide</span> la bouteille.',
-      ruSentence: "Я опустошаю бутылку.",
-    },
-  },
-  {
-    level: "A2",
-    front: {
-      fr: "économiser",
-      ru: "копить / экономить",
-      frSentence: "J'<span class=\"verb-red\">économise</span> de l'argent.",
-      ruSentence: "Я коплю деньги.",
-    },
-    back: {
-      fr: "dépenser",
-      ru: "тратить",
-      frSentence: 'Je <span class="verb-red">dépense</span> de l\'argent.',
-      ruSentence: "Я трачу деньги.",
-    },
-  },
-  {
-    level: "A2",
-    front: {
-      fr: "oublier",
-      ru: "забывать",
-      frSentence: 'J\'<span class="verb-red">oublie</span> souvent les clés.',
-      ruSentence: "Я часто забываю ключи.",
-    },
-    back: {
-      fr: "se souvenir",
-      ru: "вспоминать / помнить",
-      frSentence: 'Je me <span class="verb-red">souviens</span> de son nom.',
-      ruSentence: "Я помню его имя.",
-    },
-  },
-  {
-    level: "A2",
-    front: {
-      fr: "accepter",
-      ru: "принимать / соглашаться",
-      frSentence: 'J\'<span class="verb-red">accepte</span> ton invitation.',
-      ruSentence: "Я принимаю твоё приглашение.",
-    },
-    back: {
-      fr: "refuser",
-      ru: "отказываться / отклонять",
-      frSentence: 'Je <span class="verb-red">refuse</span> cette offre.',
-      ruSentence: "Я отклоняю это предложение.",
-    },
-  },
-  {
-    level: "A2",
-    front: {
-      fr: "pousser",
-      ru: "толкать",
-      frSentence: 'Je <span class="verb-red">pousse</span> la porte.',
-      ruSentence: "Я толкаю дверь.",
-    },
-    back: {
-      fr: "tirer",
-      ru: "тянуть",
-      frSentence: 'Je <span class="verb-red">tire</span> la porte.',
-      ruSentence: "Я тяну дверь.",
-    },
-  },
-  {
-    level: "B1",
-    front: {
-      fr: "construire",
-      ru: "строить",
-      frSentence: 'Ils <span class="verb-red">construisent</span> une maison.',
-      ruSentence: "Они строят дом.",
-    },
-    back: {
-      fr: "détruire",
-      ru: "разрушать",
-      frSentence: 'La tempête a <span class="verb-red">détruit</span> le toit.',
-      ruSentence: "Буря разрушила крышу.",
-    },
-  },
-  {
-    level: "B1",
-    front: {
-      fr: "augmenter",
-      ru: "увеличивать / повышать",
-      frSentence: 'Les prix <span class="verb-red">augmentent</span>.',
-      ruSentence: "Цены растут.",
-    },
-    back: {
-      fr: "diminuer",
-      ru: "уменьшать / снижать",
-      frSentence: 'Les prix <span class="verb-red">diminuent</span>.',
-      ruSentence: "Цены снижаются.",
-    },
-  },
-  {
-    level: "B1",
-    front: {
-      fr: "améliorer",
-      ru: "улучшать",
-      frSentence:
-        'La pratique <span class="verb-red">améliore</span> le français.',
-      ruSentence: "Практика улучшает французский.",
-    },
-    back: {
-      fr: "aggraver",
-      ru: "ухудшать / усугублять",
-      frSentence:
-        'Le retard <span class="verb-red">aggrave</span> la situation.',
-      ruSentence: "Опоздание ухудшает ситуацию.",
-    },
-  },
-  {
-    level: "B1",
-    front: {
-      fr: "accélérer",
-      ru: "ускорять",
-      frSentence: 'Le conducteur <span class="verb-red">accélère</span>.',
-      ruSentence: "Водитель ускоряется.",
-    },
-    back: {
-      fr: "ralentir",
-      ru: "замедлять",
-      frSentence: 'Le conducteur <span class="verb-red">ralentit</span>.',
-      ruSentence: "Водитель замедляется.",
-    },
-  },
-  {
-    level: "B2",
-    front: {
-      fr: "approuver",
-      ru: "одобрять",
-      frSentence: 'Le comité <span class="verb-red">approuve</span> le projet.',
-      ruSentence: "Комитет одобряет проект.",
-    },
-    back: {
-      fr: "désapprouver",
-      ru: "не одобрять / осуждать",
-      frSentence:
-        'Le public <span class="verb-red">désapprouve</span> cette décision.',
-      ruSentence: "Публика не одобряет это решение.",
-    },
-  },
-  {
-    level: "B2",
-    front: {
-      fr: "élargir",
-      ru: "расширять",
-      frSentence: 'La ville va <span class="verb-red">élargir</span> la rue.',
-      ruSentence: "Город расширит улицу.",
-    },
-    back: {
-      fr: "rétrécir",
-      ru: "сужать",
-      frSentence: 'Le passage <span class="verb-red">rétrécit</span> ici.',
-      ruSentence: "Проход здесь сужается.",
-    },
-  },
-];
-
 // Ключ для сохранения списка сложных французских слов в localStorage браузера
 const STORAGE_KEY_HARD_WORDS = "french_antonyms_hard_words_v1";
 
 // Резервное хранилище в памяти на случай, если localStorage недоступен
 let memoryHardWords = new Set();
 
+/**
+ * Безопасно получает массив карточек из глобальной переменной antonymsFrDatabase.
+ */
 function getDb() {
-  if (
-    typeof antonymsFrDatabase !== "undefined" &&
-    Array.isArray(antonymsFrDatabase)
-  ) {
+  if (typeof antonymsFrDatabase !== "undefined" && Array.isArray(antonymsFrDatabase)) {
     return antonymsFrDatabase;
   }
   if (Array.isArray(window.antonymsFrDatabase)) {
@@ -400,6 +17,9 @@ function getDb() {
   return [];
 }
 
+/**
+ * Проверяет доступность localStorage.
+ */
 function isStorageAvailable() {
   try {
     const key = "__fr_antonyms_test__";
@@ -413,6 +33,9 @@ function isStorageAvailable() {
 
 const canUseStorage = isStorageAvailable();
 
+/**
+ * Загружает сохранённые индексы сложных карточек и отсеивает некорректные значения.
+ */
 function loadHardWordIndices() {
   const maxLen = getDb().length;
   if (!canUseStorage) return new Set();
@@ -422,27 +45,30 @@ function loadHardWordIndices() {
     const parsed = JSON.parse(raw);
     if (!Array.isArray(parsed)) return new Set();
     return new Set(
-      parsed.filter((idx) => Number.isInteger(idx) && idx >= 0 && idx < maxLen),
+      parsed.filter((idx) => Number.isInteger(idx) && idx >= 0 && idx < maxLen)
     );
   } catch (e) {
     return new Set();
   }
 }
 
+/**
+ * Возвращает активный Set со сложными словами.
+ */
 function getHardWordSet() {
   return canUseStorage ? persistedHardWords : memoryHardWords;
 }
 
+/**
+ * Сохраняет Set со сложными словами в localStorage или в память.
+ */
 function saveHardWordSet(set) {
   if (!canUseStorage) {
     memoryHardWords = new Set(set);
     return;
   }
   try {
-    window.localStorage.setItem(
-      STORAGE_KEY_HARD_WORDS,
-      JSON.stringify([...set]),
-    );
+    window.localStorage.setItem(STORAGE_KEY_HARD_WORDS, JSON.stringify([...set]));
   } catch (e) {
     memoryHardWords = new Set(set);
   }
@@ -450,13 +76,15 @@ function saveHardWordSet(set) {
 
 const persistedHardWords = loadHardWordIndices();
 
+// Состояние навигации и режимов работы приложения
 let onlyHardMode = false;
 let currentIndex = 0;
 
 let isAutoPlaying = false;
-let autoToken = 0;
-let speechToken = 0;
+let autoToken = 0;   // Токен цикла авторежима
+let speechToken = 0; // Токен текущей последовательности озвучки
 
+// Получение ссылок на элементы DOM
 const card = document.getElementById("flashcard");
 const counterPrefixEl = document.getElementById("counter-prefix");
 const counterSuffixEl = document.getElementById("counter-suffix");
@@ -488,28 +116,34 @@ const speakBackBtn = document.getElementById("speak-back");
 
 // Настройки пауз (в миллисекундах)
 const TIMINGS = {
-  betweenSpeechItems: 650,
-  afterResetFlip: 750,
-  beforeFlip: 1200,
-  flipAnimation: 900,
-  afterFlipBeforeSpeak: 700,
-  beforeNextCard: 1300,
+  betweenSpeechItems: 650,   // Пауза между каждым произнесённым фрагментом
+  afterResetFlip: 750,       // Пауза после возврата карточки на лицевую сторону в авторежиме
+  beforeFlip: 1200,          // Пауза после озвучки лицевой стороны перед переворотом
+  flipAnimation: 900,        // Время проигрывания 3D-анимации переворота карточки
+  afterFlipBeforeSpeak: 700, // Пауза после переворота перед озвучкой обратной стороны
+  beforeNextCard: 1300       // Пауза после озвучки обратной стороны перед переходом к следующей карточке
 };
 
-// Скорость речи (1.0 — стандартная)
+// Скорость речи для французского и русского языков (1.0 — стандартная)
 const SPEECH_RATES = {
   frVerb: 0.72,
   ruVerb: 0.85,
   frSentence: 0.72,
-  ruSentence: 0.85,
+  ruSentence: 0.85
 };
 
+/**
+ * Обновляет строку подсказки / статуса над карточкой.
+ */
 function setStatusNotice(text) {
   if (hintTextEl) {
     hintTextEl.textContent = text;
   }
 }
 
+/**
+ * Обновляет бейдж уровня CEFR (A1, A2, B1, B2) на обеих сторонах карточки.
+ */
 function updateLevelBadges(level) {
   const normalized = ["A1", "A2", "B1", "B2"].includes(level) ? level : "A1";
   const cssClass = `level-${normalized.toLowerCase()}`;
@@ -521,17 +155,21 @@ function updateLevelBadges(level) {
   });
 }
 
+/**
+ * Возвращает массив индексов карточек в зависимости от активного фильтра.
+ */
 function getActiveIndices() {
   const db = getDb();
   const hardSet = getHardWordSet();
   if (onlyHardMode && hardSet.size > 0) {
-    return [...hardSet]
-      .filter((idx) => idx >= 0 && idx < db.length)
-      .sort((a, b) => a - b);
+    return [...hardSet].filter((idx) => idx >= 0 && idx < db.length).sort((a, b) => a - b);
   }
   return db.map((_, idx) => idx);
 }
 
+/**
+ * Обновляет счётчик карточек.
+ */
 function updateCounterDisplay(index) {
   const db = getDb();
   if (db.length === 0) {
@@ -557,6 +195,9 @@ function updateCounterDisplay(index) {
   if (counterSuffixEl) counterSuffixEl.textContent = `из ${db.length}`;
 }
 
+/**
+ * Обновляет внешний вид кнопки фильтра сложных слов.
+ */
 function updateHardFilterButton() {
   if (!hardFilterBtn) return;
   const count = getHardWordSet().size;
@@ -568,16 +209,22 @@ function updateHardFilterButton() {
   setStatusNotice(
     onlyHardMode
       ? "Режим сложных слов: кликните по голубой плашке для переворота ↔"
-      : "Нажмите на голубую плашку со словом, чтобы перевернуть карточку ↔",
+      : "Нажмите на голубую плашку со словом, чтобы перевернуть карточку ↔"
   );
 }
 
+/**
+ * Синхронизирует состояние чекбоксов на обеих сторонах карточки.
+ */
 function syncHardCheckboxes(index) {
   const isHard = getHardWordSet().has(index);
   if (hardCheckboxFront) hardCheckboxFront.checked = isHard;
   if (hardCheckboxBack) hardCheckboxBack.checked = isHard;
 }
 
+/**
+ * Сохраняет или снимает отметку «Сложное слово» для карточки по индексу.
+ */
 function setHardWordState(index, checked) {
   const hardSet = getHardWordSet();
   if (checked) {
@@ -604,12 +251,18 @@ function setHardWordState(index, checked) {
   }
 }
 
+/**
+ * Удаляет HTML-теги из строки французского примера.
+ */
 function stripHtml(html) {
   const tmp = document.createElement("div");
   tmp.innerHTML = html || "";
   return tmp.textContent || tmp.innerText || "";
 }
 
+/**
+ * Останавливает текущую озвучку и сбрасывает ожидающие таймеры.
+ */
 function stopSpeech() {
   speechToken += 1;
   try {
@@ -617,10 +270,13 @@ function stopSpeech() {
       window.speechSynthesis.cancel();
     }
   } catch (e) {
-    // игнорируем
+    // Игнорируем сбои speechSynthesis
   }
 }
 
+/**
+ * Обновляет текст и состояние кнопки «Авто» / «Стоп».
+ */
 function updateAutoButton() {
   if (!autoBtn) return;
   if (isAutoPlaying) {
@@ -632,6 +288,9 @@ function updateAutoButton() {
   }
 }
 
+/**
+ * Останавливает авторежим; при необходимости прерывает озвучку.
+ */
 function stopAutoMode({ cancelSpeech = true } = {}) {
   autoToken += 1;
   isAutoPlaying = false;
@@ -641,13 +300,14 @@ function stopAutoMode({ cancelSpeech = true } = {}) {
   }
 }
 
+/**
+ * Универсальная пауза на заданное число миллисекунд с проверкой токенов.
+ */
 function waitPause(ms, expectedAutoToken = null, expectedSpeechToken = null) {
   return new Promise((resolve) => {
     const isStillValid = () => {
-      if (expectedAutoToken !== null && expectedAutoToken !== autoToken)
-        return false;
-      if (expectedSpeechToken !== null && expectedSpeechToken !== speechToken)
-        return false;
+      if (expectedAutoToken !== null && expectedAutoToken !== autoToken) return false;
+      if (expectedSpeechToken !== null && expectedSpeechToken !== speechToken) return false;
       return true;
     };
 
@@ -671,6 +331,9 @@ function waitPause(ms, expectedAutoToken = null, expectedSpeechToken = null) {
   });
 }
 
+/**
+ * Подбирает голос из установленных в браузере под указанный язык ('fr-FR' или 'ru-RU').
+ */
 function findVoiceForLang(langCode) {
   try {
     if (!("speechSynthesis" in window)) return null;
@@ -681,12 +344,12 @@ function findVoiceForLang(langCode) {
     const shortPrefix = normalizedTarget.split("-")[0];
 
     const exactMatch = voices.find(
-      (v) => v.lang && v.lang.toLowerCase() === normalizedTarget,
+      (v) => v.lang && v.lang.toLowerCase() === normalizedTarget
     );
     if (exactMatch) return exactMatch;
 
     const prefixMatch = voices.find(
-      (v) => v.lang && v.lang.toLowerCase().startsWith(shortPrefix),
+      (v) => v.lang && v.lang.toLowerCase().startsWith(shortPrefix)
     );
     return prefixMatch || null;
   } catch (e) {
@@ -694,13 +357,10 @@ function findVoiceForLang(langCode) {
   }
 }
 
-function speakSinglePhrase(
-  text,
-  lang,
-  rate,
-  expectedAutoToken,
-  expectedSpeechToken,
-) {
+/**
+ * Произносит одну фразу на заданном языке и ждёт окончания воспроизведения.
+ */
+function speakSinglePhrase(text, lang, rate, expectedAutoToken, expectedSpeechToken) {
   return new Promise((resolve) => {
     const cleanText = String(text || "").trim();
     if (!cleanText) {
@@ -714,10 +374,8 @@ function speakSinglePhrase(
     }
 
     const isStillValid = () => {
-      if (expectedAutoToken !== null && expectedAutoToken !== autoToken)
-        return false;
-      if (expectedSpeechToken !== null && expectedSpeechToken !== speechToken)
-        return false;
+      if (expectedAutoToken !== null && expectedAutoToken !== autoToken) return false;
+      if (expectedSpeechToken !== null && expectedSpeechToken !== speechToken) return false;
       return true;
     };
 
@@ -774,18 +432,19 @@ function speakSinglePhrase(
   });
 }
 
-async function speakSideSequence(
-  sideData,
-  expectedAutoToken = null,
-  expectedSpeechToken = null,
-) {
+/**
+ * Озвучивает одну сторону карточки в порядке:
+ * 1) Французское слово
+ * 2) Русский перевод слова
+ * 3) Французское предложение
+ * 4) Русский перевод предложения
+ */
+async function speakSideSequence(sideData, expectedAutoToken = null, expectedSpeechToken = null) {
   if (!sideData) return false;
 
   const isStillValid = () => {
-    if (expectedAutoToken !== null && expectedAutoToken !== autoToken)
-      return false;
-    if (expectedSpeechToken !== null && expectedSpeechToken !== speechToken)
-      return false;
+    if (expectedAutoToken !== null && expectedAutoToken !== autoToken) return false;
+    if (expectedSpeechToken !== null && expectedSpeechToken !== speechToken) return false;
     return true;
   };
 
@@ -793,66 +452,73 @@ async function speakSideSequence(
 
   const cleanFrSentence = stripHtml(sideData.frSentence);
 
+  // 1. Французское слово
   const ok1 = await speakSinglePhrase(
     sideData.fr,
     "fr-FR",
     SPEECH_RATES.frVerb,
     expectedAutoToken,
-    expectedSpeechToken,
+    expectedSpeechToken
   );
   if (!ok1 || !isStillValid()) return false;
 
   const pause1 = await waitPause(
     TIMINGS.betweenSpeechItems,
     expectedAutoToken,
-    expectedSpeechToken,
+    expectedSpeechToken
   );
   if (!pause1 || !isStillValid()) return false;
 
+  // 2. Русский перевод слова
   const ok2 = await speakSinglePhrase(
     sideData.ru,
     "ru-RU",
     SPEECH_RATES.ruVerb,
     expectedAutoToken,
-    expectedSpeechToken,
+    expectedSpeechToken
   );
   if (!ok2 || !isStillValid()) return false;
 
   const pause2 = await waitPause(
     TIMINGS.betweenSpeechItems,
     expectedAutoToken,
-    expectedSpeechToken,
+    expectedSpeechToken
   );
   if (!pause2 || !isStillValid()) return false;
 
+  // 3. Французское предложение
   const ok3 = await speakSinglePhrase(
     cleanFrSentence,
     "fr-FR",
     SPEECH_RATES.frSentence,
     expectedAutoToken,
-    expectedSpeechToken,
+    expectedSpeechToken
   );
   if (!ok3 || !isStillValid()) return false;
 
   const pause3 = await waitPause(
     TIMINGS.betweenSpeechItems,
     expectedAutoToken,
-    expectedSpeechToken,
+    expectedSpeechToken
   );
   if (!pause3 || !isStillValid()) return false;
 
+  // 4. Русский перевод предложения
   const ok4 = await speakSinglePhrase(
     sideData.ruSentence,
     "ru-RU",
     SPEECH_RATES.ruSentence,
     expectedAutoToken,
-    expectedSpeechToken,
+    expectedSpeechToken
   );
   if (!ok4 || !isStillValid()) return false;
 
   return true;
 }
 
+/**
+ * Запуск озвучки выбранной стороны ("front" или "back") по нажатию кнопки в правом верхнем углу.
+ */
 async function triggerManualSideSpeech(sideKey) {
   if (!("speechSynthesis" in window)) {
     setStatusNotice("Озвучка недоступна в этом браузере");
@@ -872,6 +538,9 @@ async function triggerManualSideSpeech(sideKey) {
   await speakSideSequence(item[sideKey], null, currentSpeechToken);
 }
 
+/**
+ * Отрисовывает карточку по указанному индексу и возвращает её на лицевую сторону.
+ */
 function renderCard(index) {
   const db = getDb();
   if (db.length === 0) {
@@ -903,6 +572,9 @@ function renderCard(index) {
   updateCounterDisplay(safeIndex);
 }
 
+/**
+ * Переход к карточке по номеру из поля ввода.
+ */
 function jumpToInputCard() {
   const db = getDb();
   if (db.length === 0 || !cardNumberInput) return;
@@ -959,6 +631,9 @@ if (cardNumberInput) {
   });
 }
 
+/**
+ * Шаг вперёд (delta = 1) или назад (delta = -1).
+ */
 function stepCard(delta) {
   const db = getDb();
   if (db.length === 0) return;
@@ -980,6 +655,9 @@ function stepCard(delta) {
   renderCard(currentIndex);
 }
 
+/**
+ * Основной цикл авторежима.
+ */
 async function runAutoLoop(token) {
   const db = getDb();
 
@@ -1011,11 +689,7 @@ async function runAutoLoop(token) {
     const okFlipAnim = await waitPause(TIMINGS.flipAnimation, token, null);
     if (!okFlipAnim) return;
 
-    const okAfterFlip = await waitPause(
-      TIMINGS.afterFlipBeforeSpeak,
-      token,
-      null,
-    );
+    const okAfterFlip = await waitPause(TIMINGS.afterFlipBeforeSpeak, token, null);
     if (!okAfterFlip) return;
 
     const okBack = await speakSideSequence(item.back, token, null);
@@ -1035,6 +709,9 @@ async function runAutoLoop(token) {
   stopAutoMode({ cancelSpeech: false });
 }
 
+/**
+ * Включает или выключает режим «Авто».
+ */
 function toggleAutoMode() {
   if (isAutoPlaying) {
     stopAutoMode({ cancelSpeech: true });
@@ -1060,12 +737,16 @@ function toggleAutoMode() {
   runAutoLoop(currentToken);
 }
 
+/**
+ * Переворачивает карточку вручную при клике на голубую шапку.
+ */
 function toggleCardFlip() {
   stopAutoMode({ cancelSpeech: true });
   stopSpeech();
   if (card) card.classList.toggle("flipped");
 }
 
+// Назначение обработчиков событий интерфейса
 if (headerFront) headerFront.addEventListener("click", toggleCardFlip);
 if (headerBack) headerBack.addEventListener("click", toggleCardFlip);
 
@@ -1124,9 +805,7 @@ if (hardFilterBtn) {
 
     if (!onlyHardMode) {
       if (getHardWordSet().size === 0) {
-        setStatusNotice(
-          "Список сложных слов пока пуст — отметьте чекбокс на нужной карточке",
-        );
+        setStatusNotice("Список сложных слов пока пуст — отметьте чекбокс на нужной карточке");
         return;
       }
       onlyHardMode = true;
@@ -1184,15 +863,13 @@ if (randomBtn) {
   });
 }
 
-if (
-  "speechSynthesis" in window &&
-  typeof window.speechSynthesis.addEventListener === "function"
-) {
+if ("speechSynthesis" in window && typeof window.speechSynthesis.addEventListener === "function") {
   window.speechSynthesis.addEventListener("voiceschanged", () => {
     window.speechSynthesis.getVoices();
   });
 }
 
+// Первичная инициализация интерфейса
 updateHardFilterButton();
 updateAutoButton();
 renderCard(currentIndex);
