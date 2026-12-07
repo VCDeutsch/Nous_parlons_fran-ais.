@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verbes opposés — Карточки антонимов (французский)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="app-wrapper">
+    <!-- Верхний баннер -->
+    <header class="top-banner">
+      <span class="banner-rays left"></span>
+      <h1>Verbes <span class="highlight-yellow">opposés</span></h1>
+      <span class="banner-rays right"></span>
+    </header>
+
+    <!-- Панель навигации и счетчик с прямым вводом номера -->
+    <div class="status-bar">
+      <div class="counter-wrapper" id="card-counter">
+        <span id="counter-prefix">Карточка</span>
+        <input
+          type="text"
+          inputmode="numeric"
+          id="card-number-input"
+          class="card-number-input"
+          value="1"
+          aria-label="Номер карточки"
+          title="Введите номер карточки и нажмите Enter"
+        />
+        <span id="counter-suffix">из 1</span>
+      </div>
+      <span class="hint-text" id="hint-text">Нажмите на голубую плашку со словом, чтобы перевернуть карточку ↔</span>
+    </div>
+
+    <!-- Сцена с переворачивающейся карточкой -->
+    <div class="scene">
+      <div class="card" id="flashcard">
+        <div class="card-inner">
+
+          <!-- ЛИЦЕВАЯ СТОРОНА (Глагол 1) -->
+          <div class="card-face card-front">
+            <div class="card-header" id="header-front" title="Нажмите, чтобы перевернуть карточку">
+              <span class="level-badge level-a1" id="level-badge-front">A1</span>
+              <div class="de-verb" id="front-fr-verb">venir</div>
+              <button type="button" class="speak-btn" id="speak-front" title="Озвучить слово, перевод и пример">
+                🔊 <span class="speak-label">FR/RU</span>
+              </button>
+            </div>
+
+            <div class="card-body">
+              <!-- Французский блок (сверху) -->
+              <div class="de-section">
+                <p class="de-sentence" id="front-fr-sentence">
+                  Je <span class="verb-red">viens</span> à la maison.
+                </p>
+              </div>
+
+              <div class="divider"></div>
+
+              <!-- Русский блок (по центру) -->
+              <div class="ru-section">
+                <div class="ru-verb" id="front-ru-verb">приходить</div>
+                <p class="ru-sentence" id="front-ru-sentence">Я прихожу домой.</p>
+              </div>
+
+              <!-- Чекбокс «Сложное слово» внизу карточки -->
+              <div class="hard-word-footer">
+                <div class="hard-word-box" id="hard-box-front">
+                  <span class="hard-word-label">Сложное слово</span>
+                  <input type="checkbox" class="hard-word-checkbox" id="hard-checkbox-front" aria-label="Сложное слово" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ОБРАТНАЯ СТОРОНА (Противоположный глагол 2) -->
+          <div class="card-face card-back">
+            <div class="card-header" id="header-back" title="Нажмите, чтобы перевернуть обратно">
+              <span class="level-badge level-a1" id="level-badge-back">A1</span>
+              <div class="de-verb" id="back-fr-verb">partir</div>
+              <button type="button" class="speak-btn" id="speak-back" title="Озвучить слово, перевод и пример">
+                🔊 <span class="speak-label">FR/RU</span>
+              </button>
+            </div>
+
+            <div class="card-body">
+              <!-- Французский блок (сверху) -->
+              <div class="de-section">
+                <p class="de-sentence" id="back-fr-sentence">
+                  Je <span class="verb-red">pars</span> de la maison.
+                </p>
+              </div>
+
+              <div class="divider"></div>
+
+              <!-- Русский блок (по центру) -->
+              <div class="ru-section">
+                <div class="ru-verb" id="back-ru-verb">уходить / уезжать</div>
+                <p class="ru-sentence" id="back-ru-sentence">Я ухожу из дома.</p>
+              </div>
+
+              <!-- Чекбокс «Сложное слово» внизу карточки -->
+              <div class="hard-word-footer">
+                <div class="hard-word-box" id="hard-box-back">
+                  <span class="hard-word-label">Сложное слово</span>
+                  <input type="checkbox" class="hard-word-checkbox" id="hard-checkbox-back" aria-label="Сложное слово" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Кнопки управления -->
+    <div class="controls">
+      <button type="button" class="nav-btn" id="prevBtn">← Предыдущая</button>
+      <button type="button" class="nav-btn random-btn" id="randomBtn">🔀 Случайная</button>
+      <button type="button" class="nav-btn auto-btn" id="autoBtn">▶ Авто</button>
+      <button type="button" class="nav-btn hard-filter-btn" id="hardFilterBtn">★ Сложные (0)</button>
+      <button type="button" class="nav-btn" id="nextBtn">Следующая →</button>
+    </div>
+  </div>
+
+  <script src="antonyms_fr_db.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
