@@ -1,6 +1,6 @@
-// Полная база противоположных французских глаголов (Verbes opposés) — 219 карточек
-// Формат: level (A1, A2, B1, B2), front (первый глагол) <-> back (противоположный глагол)
-// В frSentence глаголы выделены тегом <span class="verb-red">...</span>
+// Полная база противоположных французских слов (Verbes et antonymes opposés) — 319 карточек
+// Формат: level (A1, A2, B1, B2), front (первое слово) <-> back (противоположное слово)
+// В frSentence целевые слова выделены тегом <span class="verb-red">...</span>
 
 const antonymsFrDatabase = [
   {
@@ -3358,6 +3358,1510 @@ const antonymsFrDatabase = [
       frSentence:
         'La presse <span class="verb-red">vilipende</span> cette décision.',
       ruSentence: "Пресса резко осуждает это решение.",
+    },
+  },
+
+  // ==========================================================================
+  // ДОБАВЛЕННЫЕ КАРТОЧКИ АНТОНИМОВ (прилагательные, наречия и базовые пары A1–B2)
+  // ==========================================================================
+  {
+    level: "A1",
+    front: {
+      fr: "grand",
+      ru: "большой / высокий",
+      frSentence: "C'est un <span class=\"verb-red\">grand</span> jardin.",
+      ruSentence: "Это большой сад.",
+    },
+    back: {
+      fr: "petit",
+      ru: "маленький",
+      frSentence: "C'est un <span class=\"verb-red\">petit</span> jardin.",
+      ruSentence: "Это маленький сад.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "vieux",
+      ru: "старый",
+      frSentence: "Ce livre est très <span class=\"verb-red\">vieux</span>.",
+      ruSentence: "Эта книга очень старая.",
+    },
+    back: {
+      fr: "jeune",
+      ru: "молодой",
+      frSentence: "Mon frère est encore <span class=\"verb-red\">jeune</span>.",
+      ruSentence: "Мой брат ещё молодой.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "nouveau",
+      ru: "новый",
+      frSentence: "J'ai un <span class=\"verb-red\">nouveau</span> téléphone.",
+      ruSentence: "У меня новый телефон.",
+    },
+    back: {
+      fr: "ancien",
+      ru: "старый / прежний",
+      frSentence: "C'est mon <span class=\"verb-red\">ancien</span> téléphone.",
+      ruSentence: "Это мой старый телефон.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "rapide",
+      ru: "быстрый",
+      frSentence: "Ce train est très <span class=\"verb-red\">rapide</span>.",
+      ruSentence: "Этот поезд очень быстрый.",
+    },
+    back: {
+      fr: "lent",
+      ru: "медленный",
+      frSentence: "La tortue est très <span class=\"verb-red\">lente</span>.",
+      ruSentence: "Черепаха очень медленная.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "bon",
+      ru: "хороший",
+      frSentence: "Ce gâteau est très <span class=\"verb-red\">bon</span>.",
+      ruSentence: "Этот торт очень хороший.",
+    },
+    back: {
+      fr: "mauvais",
+      ru: "плохой",
+      frSentence: "Le temps est <span class=\"verb-red\">mauvais</span> aujourd'hui.",
+      ruSentence: "Сегодня плохая погода.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "cher",
+      ru: "дорогой",
+      frSentence: "Ce restaurant est trop <span class=\"verb-red\">cher</span>.",
+      ruSentence: "Этот ресторан слишком дорогой.",
+    },
+    back: {
+      fr: "bon marché",
+      ru: "дешёвый",
+      frSentence: "Ce billet est <span class=\"verb-red\">bon marché</span>.",
+      ruSentence: "Этот билет дешёвый.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "beau",
+      ru: "красивый",
+      frSentence: "Quel <span class=\"verb-red\">beau</span> paysage !",
+      ruSentence: "Какой красивый пейзаж!",
+    },
+    back: {
+      fr: "laid",
+      ru: "некрасивый / уродливый",
+      frSentence: "Ce bâtiment est <span class=\"verb-red\">laid</span>.",
+      ruSentence: "Это здание некрасивое.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "chaud",
+      ru: "горячий / тёплый",
+      frSentence: "Le café est très <span class=\"verb-red\">chaud</span>.",
+      ruSentence: "Кофе очень горячий.",
+    },
+    back: {
+      fr: "froid",
+      ru: "холодный",
+      frSentence: "L'eau est trop <span class=\"verb-red\">froide</span>.",
+      ruSentence: "Вода слишком холодная.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "facile",
+      ru: "лёгкий / простой",
+      frSentence: "Cet exercice est <span class=\"verb-red\">facile</span>.",
+      ruSentence: "Это упражнение лёгкое.",
+    },
+    back: {
+      fr: "difficile",
+      ru: "трудный / сложный",
+      frSentence: "Cet examen est <span class=\"verb-red\">difficile</span>.",
+      ruSentence: "Этот экзамен трудный.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "heureux",
+      ru: "счастливый",
+      frSentence: "Elle est très <span class=\"verb-red\">heureuse</span>.",
+      ruSentence: "Она очень счастлива.",
+    },
+    back: {
+      fr: "triste",
+      ru: "грустный",
+      frSentence: "Pourquoi es-tu <span class=\"verb-red\">triste</span> ?",
+      ruSentence: "Почему ты грустный?",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "fort",
+      ru: "сильный",
+      frSentence: "Il est très <span class=\"verb-red\">fort</span>.",
+      ruSentence: "Он очень сильный.",
+    },
+    back: {
+      fr: "faible",
+      ru: "слабый",
+      frSentence: "Je me sens un peu <span class=\"verb-red\">faible</span>.",
+      ruSentence: "Я чувствую себя немного слабым.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "long",
+      ru: "длинный",
+      frSentence: "Le film est trop <span class=\"verb-red\">long</span>.",
+      ruSentence: "Фильм слишком длинный.",
+    },
+    back: {
+      fr: "court",
+      ru: "короткий",
+      frSentence: "Le trajet est très <span class=\"verb-red\">court</span>.",
+      ruSentence: "Путь очень короткий.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "clair",
+      ru: "светлый / ясный",
+      frSentence: "La chambre est très <span class=\"verb-red\">claire</span>.",
+      ruSentence: "Комната очень светлая.",
+    },
+    back: {
+      fr: "sombre",
+      ru: "тёмный",
+      frSentence: "La rue est <span class=\"verb-red\">sombre</span> la nuit.",
+      ruSentence: "Улица тёмная ночью.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "plein",
+      ru: "полный",
+      frSentence: "Le verre est <span class=\"verb-red\">plein</span>.",
+      ruSentence: "Стакан полон.",
+    },
+    back: {
+      fr: "vide",
+      ru: "пустой",
+      frSentence: "La boîte est <span class=\"verb-red\">vide</span>.",
+      ruSentence: "Коробка пустая.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "propre",
+      ru: "чистый",
+      frSentence: "Ta chemise est <span class=\"verb-red\">propre</span>.",
+      ruSentence: "Твоя рубашка чистая.",
+    },
+    back: {
+      fr: "sale",
+      ru: "грязный",
+      frSentence: "Mes mains sont <span class=\"verb-red\">sales</span>.",
+      ruSentence: "Мои руки грязные.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "haut",
+      ru: "высокий",
+      frSentence: "Cette montagne est <span class=\"verb-red\">haute</span>.",
+      ruSentence: "Эта гора высокая.",
+    },
+    back: {
+      fr: "bas",
+      ru: "низкий",
+      frSentence: "Le plafond est très <span class=\"verb-red\">bas</span>.",
+      ruSentence: "Потолок очень низкий.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "riche",
+      ru: "богатый",
+      frSentence: "C'est un homme <span class=\"verb-red\">riche</span>.",
+      ruSentence: "Это богатый человек.",
+    },
+    back: {
+      fr: "pauvre",
+      ru: "бедный",
+      frSentence: "Il aide les gens <span class=\"verb-red\">pauvres</span>.",
+      ruSentence: "Он помогает бедным людям.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "lourd",
+      ru: "тяжёлый",
+      frSentence: "Cette valise est <span class=\"verb-red\">lourde</span>.",
+      ruSentence: "Этот чемодан тяжёлый.",
+    },
+    back: {
+      fr: "léger",
+      ru: "лёгкий (по весу)",
+      frSentence: "Ce sac est très <span class=\"verb-red\">léger</span>.",
+      ruSentence: "Эта сумка очень лёгкая.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "ouvert",
+      ru: "открытый",
+      frSentence: "Le magasin est <span class=\"verb-red\">ouvert</span>.",
+      ruSentence: "Магазин открыт.",
+    },
+    back: {
+      fr: "fermé",
+      ru: "закрытый",
+      frSentence: "La porte est <span class=\"verb-red\">fermée</span>.",
+      ruSentence: "Дверь закрыта.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "vrai",
+      ru: "правдивый / верный",
+      frSentence: "Cette histoire est <span class=\"verb-red\">vraie</span>.",
+      ruSentence: "Эта история правдивая.",
+    },
+    back: {
+      fr: "faux",
+      ru: "ложный / неверный",
+      frSentence: "Cette réponse est <span class=\"verb-red\">fausse</span>.",
+      ruSentence: "Этот ответ неверный.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "malade",
+      ru: "больной",
+      frSentence: "Mon fils est <span class=\"verb-red\">malade</span> aujourd'hui.",
+      ruSentence: "Мой сын сегодня болен.",
+    },
+    back: {
+      fr: "en bonne santé",
+      ru: "здоровый",
+      frSentence: "Elle est <span class=\"verb-red\">en bonne santé</span>.",
+      ruSentence: "Она здорова.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "fatigué",
+      ru: "уставший",
+      frSentence: "Je suis très <span class=\"verb-red\">fatigué</span> ce soir.",
+      ruSentence: "Я очень устал сегодня вечером.",
+    },
+    back: {
+      fr: "reposé",
+      ru: "отдохнувший",
+      frSentence: "Je me sens bien <span class=\"verb-red\">reposé</span>.",
+      ruSentence: "Я чувствую себя хорошо отдохнувшим.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "content",
+      ru: "довольный",
+      frSentence: "Je suis <span class=\"verb-red\">content</span> du résultat.",
+      ruSentence: "Я доволен результатом.",
+    },
+    back: {
+      fr: "mécontent",
+      ru: "недовольный",
+      frSentence: "Le client est <span class=\"verb-red\">mécontent</span>.",
+      ruSentence: "Клиент недоволен.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "gentil",
+      ru: "добрый / милый",
+      frSentence: "Ton voisin est très <span class=\"verb-red\">gentil</span>.",
+      ruSentence: "Твой сосед очень добрый.",
+    },
+    back: {
+      fr: "méchant",
+      ru: "злой / вредный",
+      frSentence: "Ce chien n'est pas <span class=\"verb-red\">méchant</span>.",
+      ruSentence: "Эта собака не злая.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "intelligent",
+      ru: "умный",
+      frSentence: "C'est une élève <span class=\"verb-red\">intelligente</span>.",
+      ruSentence: "Это умная ученица.",
+    },
+    back: {
+      fr: "stupide",
+      ru: "глупый",
+      frSentence: "C'est une erreur <span class=\"verb-red\">stupide</span>.",
+      ruSentence: "Это глупая ошибка.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "tôt",
+      ru: "рано",
+      frSentence: "Je me réveille <span class=\"verb-red\">tôt</span>.",
+      ruSentence: "Я просыпаюсь рано.",
+    },
+    back: {
+      fr: "tard",
+      ru: "поздно",
+      frSentence: "Il rentre souvent <span class=\"verb-red\">tard</span>.",
+      ruSentence: "Он часто возвращается поздно.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "près",
+      ru: "близко",
+      frSentence: "La gare est tout <span class=\"verb-red\">près</span>.",
+      ruSentence: "Вокзал совсем близко.",
+    },
+    back: {
+      fr: "loin",
+      ru: "далеко",
+      frSentence: "L'aéroport est très <span class=\"verb-red\">loin</span>.",
+      ruSentence: "Аэропорт очень далеко.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "toujours",
+      ru: "всегда",
+      frSentence: "Il arrive <span class=\"verb-red\">toujours</span> à l'heure.",
+      ruSentence: "Он всегда приходит вовремя.",
+    },
+    back: {
+      fr: "jamais",
+      ru: "никогда",
+      frSentence: "Je ne fume <span class=\"verb-red\">jamais</span>.",
+      ruSentence: "Я никогда не курю.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "souvent",
+      ru: "часто",
+      frSentence: "Nous allons <span class=\"verb-red\">souvent</span> au parc.",
+      ruSentence: "Мы часто ходим в парк.",
+    },
+    back: {
+      fr: "rarement",
+      ru: "редко",
+      frSentence: "Il regarde <span class=\"verb-red\">rarement</span> la télé.",
+      ruSentence: "Он редко смотрит телевизор.",
+    },
+  },
+  {
+    level: "A1",
+    front: {
+      fr: "beaucoup",
+      ru: "много",
+      frSentence: "Il lit <span class=\"verb-red\">beaucoup</span> de livres.",
+      ruSentence: "Он читает много книг.",
+    },
+    back: {
+      fr: "peu",
+      ru: "мало",
+      frSentence: "Elle boit <span class=\"verb-red\">peu</span> de café.",
+      ruSentence: "Она пьёт мало кофе.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "bruyant",
+      ru: "шумный",
+      frSentence: "Cette rue est trop <span class=\"verb-red\">bruyante</span>.",
+      ruSentence: "Эта улица слишком шумная.",
+    },
+    back: {
+      fr: "calme",
+      ru: "тихий / спокойный",
+      frSentence: "Le quartier est très <span class=\"verb-red\">calme</span>.",
+      ruSentence: "Район очень тихий.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "épais",
+      ru: "толстый / густой",
+      frSentence: "Ce manteau est bien <span class=\"verb-red\">épais</span>.",
+      ruSentence: "Это пальто очень толстое.",
+    },
+    back: {
+      fr: "mince",
+      ru: "тонкий / стройный",
+      frSentence: "Le papier est trop <span class=\"verb-red\">mince</span>.",
+      ruSentence: "Бумага слишком тонкая.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "large",
+      ru: "широкий",
+      frSentence: "Cette avenue est très <span class=\"verb-red\">large</span>.",
+      ruSentence: "Этот проспект очень широкий.",
+    },
+    back: {
+      fr: "étroit",
+      ru: "узкий",
+      frSentence: "La ruelle est trop <span class=\"verb-red\">étroite</span>.",
+      ruSentence: "Переулок слишком узкий.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "profond",
+      ru: "глубокий",
+      frSentence: "Le lac est très <span class=\"verb-red\">profond</span>.",
+      ruSentence: "Озеро очень глубокое.",
+    },
+    back: {
+      fr: "peu profond",
+      ru: "мелкий",
+      frSentence: "La rivière est <span class=\"verb-red\">peu profonde</span> ici.",
+      ruSentence: "Река здесь мелкая.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "dur",
+      ru: "твёрдый",
+      frSentence: "Ce matelas est trop <span class=\"verb-red\">dur</span>.",
+      ruSentence: "Этот матрас слишком твёрдый.",
+    },
+    back: {
+      fr: "mou",
+      ru: "мягкий",
+      frSentence: "L'oreiller est très <span class=\"verb-red\">mou</span>.",
+      ruSentence: "Подушка очень мягкая.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "doux",
+      ru: "нежный / сладкий / мягкий",
+      frSentence: "Sa voix est très <span class=\"verb-red\">douce</span>.",
+      ruSentence: "Её голос очень нежный.",
+    },
+    back: {
+      fr: "amer",
+      ru: "горький",
+      frSentence: "Ce médicament est <span class=\"verb-red\">amer</span>.",
+      ruSentence: "Это лекарство горькое.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "sucré",
+      ru: "сладкий",
+      frSentence: "Ce thé est trop <span class=\"verb-red\">sucré</span>.",
+      ruSentence: "Этот чай слишком сладкий.",
+    },
+    back: {
+      fr: "salé",
+      ru: "солёный",
+      frSentence: "La soupe est un peu <span class=\"verb-red\">salée</span>.",
+      ruSentence: "Суп немного пересолен.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "sec",
+      ru: "сухой",
+      frSentence: "Le linge est déjà <span class=\"verb-red\">sec</span>.",
+      ruSentence: "Бельё уже сухое.",
+    },
+    back: {
+      fr: "mouillé",
+      ru: "мокрый",
+      frSentence: "Mes chaussures sont <span class=\"verb-red\">mouillées</span>.",
+      ruSentence: "Мои ботинки мокрые.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "lisse",
+      ru: "гладкий",
+      frSentence: "La glace est bien <span class=\"verb-red\">lisse</span>.",
+      ruSentence: "Лёд совсем гладкий.",
+    },
+    back: {
+      fr: "rugueux",
+      ru: "шершавый",
+      frSentence: "Ce bois est <span class=\"verb-red\">rugueux</span>.",
+      ruSentence: "Это дерево шершавое.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "pointu",
+      ru: "острый",
+      frSentence: "Ce crayon est bien <span class=\"verb-red\">pointu</span>.",
+      ruSentence: "Этот карандаш хорошо заточен.",
+    },
+    back: {
+      fr: "émoussé",
+      ru: "тупой",
+      frSentence: "Ce couteau est <span class=\"verb-red\">émoussé</span>.",
+      ruSentence: "Этот нож тупой.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "droit",
+      ru: "прямой",
+      frSentence: "Tracez une ligne <span class=\"verb-red\">droite</span>.",
+      ruSentence: "Проведите прямую линию.",
+    },
+    back: {
+      fr: "courbe",
+      ru: "кривой / изогнутый",
+      frSentence: "La route est très <span class=\"verb-red\">courbe</span>.",
+      ruSentence: "Дорога очень извилистая.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "courageux",
+      ru: "смелый",
+      frSentence: "Le pompier est très <span class=\"verb-red\">courageux</span>.",
+      ruSentence: "Пожарный очень смелый.",
+    },
+    back: {
+      fr: "peureux",
+      ru: "пугливый / трусливый",
+      frSentence: "Ce chat est assez <span class=\"verb-red\">peureux</span>.",
+      ruSentence: "Этот кот довольно пугливый.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "généreux",
+      ru: "щедрый",
+      frSentence: "Elle est toujours <span class=\"verb-red\">généreuse</span>.",
+      ruSentence: "Она всегда щедра.",
+    },
+    back: {
+      fr: "avare",
+      ru: "скупой / жадный",
+      frSentence: "Cet homme est très <span class=\"verb-red\">avare</span>.",
+      ruSentence: "Этот человек очень скупой.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "travailleur",
+      ru: "трудолюбивый",
+      frSentence: "C'est un étudiant <span class=\"verb-red\">travailleur</span>.",
+      ruSentence: "Это трудолюбивый студент.",
+    },
+    back: {
+      fr: "paresseux",
+      ru: "ленивый",
+      frSentence: "Le dimanche, je suis <span class=\"verb-red\">paresseux</span>.",
+      ruSentence: "В воскресенье я ленивый.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "poli",
+      ru: "вежливый",
+      frSentence: "Ce garçon est très <span class=\"verb-red\">poli</span>.",
+      ruSentence: "Этот мальчик очень вежливый.",
+    },
+    back: {
+      fr: "impoli",
+      ru: "невежливый / грубый",
+      frSentence: "Il est <span class=\"verb-red\">impoli</span> de couper la parole.",
+      ruSentence: "Невежливо перебивать.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "patient",
+      ru: "терпеливый",
+      frSentence: "Le professeur est très <span class=\"verb-red\">patient</span>.",
+      ruSentence: "Учитель очень терпеливый.",
+    },
+    back: {
+      fr: "impatient",
+      ru: "нетерпеливый",
+      frSentence: "Les enfants sont <span class=\"verb-red\">impatients</span>.",
+      ruSentence: "Дети нетерпеливы.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "ponctuel",
+      ru: "пунктуальный",
+      frSentence: "Elle est toujours <span class=\"verb-red\">ponctuelle</span>.",
+      ruSentence: "Она всегда пунктуальна.",
+    },
+    back: {
+      fr: "en retard",
+      ru: "опаздывающий",
+      frSentence: "Le train est <span class=\"verb-red\">en retard</span>.",
+      ruSentence: "Поезд опаздывает.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "libre",
+      ru: "свободный",
+      frSentence: "Cette place est <span class=\"verb-red\">libre</span>.",
+      ruSentence: "Это место свободно.",
+    },
+    back: {
+      fr: "occupé",
+      ru: "занятый",
+      frSentence: "La ligne est <span class=\"verb-red\">occupée</span>.",
+      ruSentence: "Линия занята.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "utile",
+      ru: "полезный",
+      frSentence: "Ce dictionnaire est très <span class=\"verb-red\">utile</span>.",
+      ruSentence: "Этот словарь очень полезный.",
+    },
+    back: {
+      fr: "inutile",
+      ru: "бесполезный",
+      frSentence: "Cet objet est <span class=\"verb-red\">inutile</span>.",
+      ruSentence: "Этот предмет бесполезен.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "possible",
+      ru: "возможный",
+      frSentence: "Tout est <span class=\"verb-red\">possible</span>.",
+      ruSentence: "Всё возможно.",
+    },
+    back: {
+      fr: "impossible",
+      ru: "невозможный",
+      frSentence: "C'est <span class=\"verb-red\">impossible</span> aujourd'hui.",
+      ruSentence: "Сегодня это невозможно.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "nécessaire",
+      ru: "необходимый",
+      frSentence: "Ce document est <span class=\"verb-red\">nécessaire</span>.",
+      ruSentence: "Этот документ необходим.",
+    },
+    back: {
+      fr: "superflu",
+      ru: "лишний / ненужный",
+      frSentence: "Ce détail est <span class=\"verb-red\">superflu</span>.",
+      ruSentence: "Эта деталь лишняя.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "intéressant",
+      ru: "интересный",
+      frSentence: "Ce livre est <span class=\"verb-red\">intéressant</span>.",
+      ruSentence: "Эта книга интересная.",
+    },
+    back: {
+      fr: "ennuyeux",
+      ru: "скучный",
+      frSentence: "Le discours était <span class=\"verb-red\">ennuyeux</span>.",
+      ruSentence: "Речь была скучной.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "amusant",
+      ru: "забавный / весёлый",
+      frSentence: "Ce jeu est très <span class=\"verb-red\">amusant</span>.",
+      ruSentence: "Эта игра очень весёлая.",
+    },
+    back: {
+      fr: "sérieux",
+      ru: "серьёзный",
+      frSentence: "Il a un air <span class=\"verb-red\">sérieux</span>.",
+      ruSentence: "У него серьёзный вид.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "curieux",
+      ru: "любопытный",
+      frSentence: "Les enfants sont <span class=\"verb-red\">curieux</span>.",
+      ruSentence: "Дети любопытны.",
+    },
+    back: {
+      fr: "indifférent",
+      ru: "равнодушный",
+      frSentence: "Il reste <span class=\"verb-red\">indifférent</span>.",
+      ruSentence: "Он остаётся равнодушным.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "moderne",
+      ru: "современный",
+      frSentence: "C'est un immeuble <span class=\"verb-red\">moderne</span>.",
+      ruSentence: "Это современное здание.",
+    },
+    back: {
+      fr: "traditionnel",
+      ru: "традиционный",
+      frSentence: "C'est un plat <span class=\"verb-red\">traditionnel</span>.",
+      ruSentence: "Это традиционное блюдо.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "public",
+      ru: "общественный / публичный",
+      frSentence: "C'est un parc <span class=\"verb-red\">public</span>.",
+      ruSentence: "Это общественный парк.",
+    },
+    back: {
+      fr: "privé",
+      ru: "частный",
+      frSentence: "C'est une propriété <span class=\"verb-red\">privée</span>.",
+      ruSentence: "Это частная собственность.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "gratuit",
+      ru: "бесплатный",
+      frSentence: "L'entrée est <span class=\"verb-red\">gratuite</span>.",
+      ruSentence: "Вход бесплатный.",
+    },
+    back: {
+      fr: "payant",
+      ru: "платный",
+      frSentence: "Le parking est <span class=\"verb-red\">payant</span>.",
+      ruSentence: "Парковка платная.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "frais",
+      ru: "свежий / прохладный",
+      frSentence: "Ce pain est tout <span class=\"verb-red\">frais</span>.",
+      ruSentence: "Этот хлеб совсем свежий.",
+    },
+    back: {
+      fr: "rassis",
+      ru: "чёрствый / несвежий",
+      frSentence: "Le pain est déjà <span class=\"verb-red\">rassis</span>.",
+      ruSentence: "Хлеб уже чёрствый.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "mûr",
+      ru: "спелый",
+      frSentence: "Ces pommes sont bien <span class=\"verb-red\">mûres</span>.",
+      ruSentence: "Эти яблоки совсем спелые.",
+    },
+    back: {
+      fr: "vert",
+      ru: "незрелый / зелёный",
+      frSentence: "Cette banane est encore <span class=\"verb-red\">verte</span>.",
+      ruSentence: "Этот банан ещё зелёный.",
+    },
+  },
+  {
+    level: "A2",
+    front: {
+      fr: "vivant",
+      ru: "живой",
+      frSentence: "Les poissons sont <span class=\"verb-red\">vivants</span>.",
+      ruSentence: "Рыбы живые.",
+    },
+    back: {
+      fr: "mort",
+      ru: "мёртвый",
+      frSentence: "L'arbre est <span class=\"verb-red\">mort</span>.",
+      ruSentence: "Дерево мёртвое.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "optimiste",
+      ru: "оптимистичный",
+      frSentence: "Elle reste toujours <span class=\"verb-red\">optimiste</span>.",
+      ruSentence: "Она всегда остаётся оптимисткой.",
+    },
+    back: {
+      fr: "pessimiste",
+      ru: "пессимистичный",
+      frSentence: "Ne sois pas si <span class=\"verb-red\">pessimiste</span>.",
+      ruSentence: "Не будь таким пессимистом.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "actif",
+      ru: "активный",
+      frSentence: "Il mène une vie <span class=\"verb-red\">active</span>.",
+      ruSentence: "Он ведёт активную жизнь.",
+    },
+    back: {
+      fr: "passif",
+      ru: "пассивный",
+      frSentence: "Il reste trop <span class=\"verb-red\">passif</span>.",
+      ruSentence: "Он остаётся слишком пассивным.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "flexible",
+      ru: "гибкий",
+      frSentence: "Nos horaires sont <span class=\"verb-red\">flexibles</span>.",
+      ruSentence: "Наш график гибкий.",
+    },
+    back: {
+      fr: "rigide",
+      ru: "жёсткий / негибкий",
+      frSentence: "Ce règlement est trop <span class=\"verb-red\">rigide</span>.",
+      ruSentence: "Этот регламент слишком жёсткий.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "efficace",
+      ru: "эффективный",
+      frSentence: "Cette méthode est <span class=\"verb-red\">efficace</span>.",
+      ruSentence: "Этот метод эффективен.",
+    },
+    back: {
+      fr: "inefficace",
+      ru: "неэффективный",
+      frSentence: "Ce remède est <span class=\"verb-red\">inefficace</span>.",
+      ruSentence: "Это средство неэффективно.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "légal",
+      ru: "законный / легальный",
+      frSentence: "Cette activité est <span class=\"verb-red\">légale</span>.",
+      ruSentence: "Эта деятельность законна.",
+    },
+    back: {
+      fr: "illégal",
+      ru: "незаконный / нелегальный",
+      frSentence: "Le stationnement ici est <span class=\"verb-red\">illégal</span>.",
+      ruSentence: "Парковка здесь незаконна.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "logique",
+      ru: "логичный",
+      frSentence: "Ton raisonnement est <span class=\"verb-red\">logique</span>.",
+      ruSentence: "Твоё рассуждение логично.",
+    },
+    back: {
+      fr: "illogique",
+      ru: "нелогичный",
+      frSentence: "Sa réaction semble <span class=\"verb-red\">illogique</span>.",
+      ruSentence: "Его реакция кажется нелогичной.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "régulier",
+      ru: "регулярный",
+      frSentence: "Un entraînement <span class=\"verb-red\">régulier</span> aide.",
+      ruSentence: "Регулярные тренировки помогают.",
+    },
+    back: {
+      fr: "irrégulier",
+      ru: "нерегулярный",
+      frSentence: "Son rythme est <span class=\"verb-red\">irrégulier</span>.",
+      ruSentence: "Его ритм нерегулярный.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "responsable",
+      ru: "ответственный",
+      frSentence: "C'est une personne <span class=\"verb-red\">responsable</span>.",
+      ruSentence: "Это ответственный человек.",
+    },
+    back: {
+      fr: "irresponsable",
+      ru: "безответственный",
+      frSentence: "Ce comportement est <span class=\"verb-red\">irresponsable</span>.",
+      ruSentence: "Это поведение безответственно.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "capable",
+      ru: "способный",
+      frSentence: "Elle est <span class=\"verb-red\">capable</span> de réussir.",
+      ruSentence: "Она способна добиться успеха.",
+    },
+    back: {
+      fr: "incapable",
+      ru: "неспособный",
+      frSentence: "Il est <span class=\"verb-red\">incapable</span> de mentir.",
+      ruSentence: "Он неспособен лгать.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "visible",
+      ru: "видимый",
+      frSentence: "L'étoile est <span class=\"verb-red\">visible</span> ce soir.",
+      ruSentence: "Звезда видна сегодня вечером.",
+    },
+    back: {
+      fr: "invisible",
+      ru: "невидимый",
+      frSentence: "Ce gaz est <span class=\"verb-red\">invisible</span>.",
+      ruSentence: "Этот газ невидим.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "certain",
+      ru: "уверенный / определённый",
+      frSentence: "J'en suis <span class=\"verb-red\">certain</span>.",
+      ruSentence: "Я в этом уверен.",
+    },
+    back: {
+      fr: "incertain",
+      ru: "неуверенный / неопределённый",
+      frSentence: "L'avenir reste <span class=\"verb-red\">incertain</span>.",
+      ruSentence: "Будущее остаётся неопределённым.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "précis",
+      ru: "точный",
+      frSentence: "Donne-moi une heure <span class=\"verb-red\">précise</span>.",
+      ruSentence: "Назови мне точное время.",
+    },
+    back: {
+      fr: "vague",
+      ru: "расплывчатый / неточный",
+      frSentence: "Sa réponse était très <span class=\"verb-red\">vague</span>.",
+      ruSentence: "Его ответ был очень расплывчатым.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "complet",
+      ru: "полный / завершённый",
+      frSentence: "La liste est <span class=\"verb-red\">complète</span>.",
+      ruSentence: "Список полный.",
+    },
+    back: {
+      fr: "incomplet",
+      ru: "неполный",
+      frSentence: "Ce dossier est <span class=\"verb-red\">incomplet</span>.",
+      ruSentence: "Это досье неполное.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "fréquent",
+      ru: "частый",
+      frSentence: "Les retards sont <span class=\"verb-red\">fréquents</span>.",
+      ruSentence: "Опоздания часты.",
+    },
+    back: {
+      fr: "rare",
+      ru: "редкий",
+      frSentence: "C'est un oiseau très <span class=\"verb-red\">rare</span>.",
+      ruSentence: "Это очень редкая птица.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "stable",
+      ru: "стабильный",
+      frSentence: "La situation est <span class=\"verb-red\">stable</span>.",
+      ruSentence: "Ситуация стабильная.",
+    },
+    back: {
+      fr: "instable",
+      ru: "нестабильный",
+      frSentence: "Le temps est <span class=\"verb-red\">instable</span>.",
+      ruSentence: "Погода нестабильная.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "direct",
+      ru: "прямой / непосредственный",
+      frSentence: "C'est un vol <span class=\"verb-red\">direct</span>.",
+      ruSentence: "Это прямой рейс.",
+    },
+    back: {
+      fr: "indirect",
+      ru: "косвенный / непрямой",
+      frSentence: "C'est une preuve <span class=\"verb-red\">indirecte</span>.",
+      ruSentence: "Это косвенное доказательство.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "constant",
+      ru: "постоянный",
+      frSentence: "La vitesse reste <span class=\"verb-red\">constante</span>.",
+      ruSentence: "Скорость остаётся постоянной.",
+    },
+    back: {
+      fr: "variable",
+      ru: "переменный / изменчивый",
+      frSentence: "Les prix sont <span class=\"verb-red\">variables</span>.",
+      ruSentence: "Цены изменчивы.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "naturel",
+      ru: "естественный / натуральный",
+      frSentence: "Ce jus est 100 % <span class=\"verb-red\">naturel</span>.",
+      ruSentence: "Этот сок на 100 % натуральный.",
+    },
+    back: {
+      fr: "artificiel",
+      ru: "искусственный",
+      frSentence: "Cette lumière est <span class=\"verb-red\">artificielle</span>.",
+      ruSentence: "Этот свет искусственный.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "honnête",
+      ru: "честный",
+      frSentence: "C'est un commerçant <span class=\"verb-red\">honnête</span>.",
+      ruSentence: "Это честный торговец.",
+    },
+    back: {
+      fr: "malhonnête",
+      ru: "нечестный",
+      frSentence: "Cette offre est <span class=\"verb-red\">malhonnête</span>.",
+      ruSentence: "Это предложение нечестное.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "modeste",
+      ru: "скромный",
+      frSentence: "Il reste très <span class=\"verb-red\">modeste</span>.",
+      ruSentence: "Он остаётся очень скромным.",
+    },
+    back: {
+      fr: "arrogant",
+      ru: "высокомерный",
+      frSentence: "Son ton est <span class=\"verb-red\">arrogant</span>.",
+      ruSentence: "Его тон высокомерный.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "adroit",
+      ru: "ловкий / умелый",
+      frSentence: "Il est très <span class=\"verb-red\">adroit</span> de ses mains.",
+      ruSentence: "Он очень ловкий.",
+    },
+    back: {
+      fr: "maladroit",
+      ru: "неловкий / неуклюжий",
+      frSentence: "Je suis parfois <span class=\"verb-red\">maladroit</span>.",
+      ruSentence: "Иногда я бываю неуклюжим.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "discret",
+      ru: "незаметный / тактичный",
+      frSentence: "Soyez <span class=\"verb-red\">discret</span>, s'il vous plaît.",
+      ruSentence: "Будьте тактичны, пожалуйста.",
+    },
+    back: {
+      fr: "indiscret",
+      ru: "нескромный / бестактный",
+      frSentence: "C'est une question <span class=\"verb-red\">indiscrète</span>.",
+      ruSentence: "Это нескромный вопрос.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "satisfait",
+      ru: "удовлетворённый",
+      frSentence: "Nous sommes <span class=\"verb-red\">satisfaits</span> du service.",
+      ruSentence: "Мы довольны сервисом.",
+    },
+    back: {
+      fr: "insatisfait",
+      ru: "неудовлетворённый",
+      frSentence: "Il reste <span class=\"verb-red\">insatisfait</span>.",
+      ruSentence: "Он остаётся неудовлетворённым.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "concret",
+      ru: "конкретный",
+      frSentence: "Donnez un exemple <span class=\"verb-red\">concret</span>.",
+      ruSentence: "Приведите конкретный пример.",
+    },
+    back: {
+      fr: "abstrait",
+      ru: "абстрактный",
+      frSentence: "C'est un concept <span class=\"verb-red\">abstrait</span>.",
+      ruSentence: "Это абстрактное понятие.",
+    },
+  },
+  {
+    level: "B1",
+    front: {
+      fr: "temporaire",
+      ru: "временный",
+      frSentence: "C'est un emploi <span class=\"verb-red\">temporaire</span>.",
+      ruSentence: "Это временная работа.",
+    },
+    back: {
+      fr: "permanent",
+      ru: "постоянный",
+      frSentence: "Il a un contrat <span class=\"verb-red\">permanent</span>.",
+      ruSentence: "У него постоянный контракт.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "constructif",
+      ru: "конструктивный",
+      frSentence: "Votre critique est <span class=\"verb-red\">constructive</span>.",
+      ruSentence: "Ваша критика конструктивна.",
+    },
+    back: {
+      fr: "destructif",
+      ru: "разрушительный / деструктивный",
+      frSentence: "La colère est <span class=\"verb-red\">destructive</span>.",
+      ruSentence: "Гнев разрушителен.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "superficiel",
+      ru: "поверхностный",
+      frSentence: "Cette analyse est <span class=\"verb-red\">superficielle</span>.",
+      ruSentence: "Этот анализ поверхностный.",
+    },
+    back: {
+      fr: "approfondi",
+      ru: "глубокий / основательный",
+      frSentence: "Il faut une étude <span class=\"verb-red\">approfondie</span>.",
+      ruSentence: "Нужно глубокое исследование.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "pertinent",
+      ru: "уместный / релевантный",
+      frSentence: "Votre remarque est <span class=\"verb-red\">pertinente</span>.",
+      ruSentence: "Ваше замечание уместно.",
+    },
+    back: {
+      fr: "non pertinent",
+      ru: "неуместный / нерелевантный",
+      frSentence: "Ce détail est <span class=\"verb-red\">non pertinent</span>.",
+      ruSentence: "Эта деталь не относится к делу.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "explicite",
+      ru: "явный / недвусмысленный",
+      frSentence: "La règle est <span class=\"verb-red\">explicite</span>.",
+      ruSentence: "Правило сформулировано явно.",
+    },
+    back: {
+      fr: "implicite",
+      ru: "неявный / подразумеваемый",
+      frSentence: "C'est un accord <span class=\"verb-red\">implicite</span>.",
+      ruSentence: "Это негласное соглашение.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "indispensable",
+      ru: "незаменимый / крайне необходимый",
+      frSentence: "L'eau est <span class=\"verb-red\">indispensable</span> à la vie.",
+      ruSentence: "Вода необходима для жизни.",
+    },
+    back: {
+      fr: "dispensable",
+      ru: "необязательный",
+      frSentence: "Cet accessoire est <span class=\"verb-red\">dispensable</span>.",
+      ruSentence: "Этот аксессуар необязателен.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "durable",
+      ru: "долговечный / устойчивый",
+      frSentence: "Nous cherchons une paix <span class=\"verb-red\">durable</span>.",
+      ruSentence: "Мы стремимся к прочному миру.",
+    },
+    back: {
+      fr: "éphémère",
+      ru: "мимолётный / недолговечный",
+      frSentence: "La gloire est souvent <span class=\"verb-red\">éphémère</span>.",
+      ruSentence: "Слава часто мимолётна.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "objectif",
+      ru: "объективный",
+      frSentence: "Un juge doit être <span class=\"verb-red\">objectif</span>.",
+      ruSentence: "Судья должен быть объективным.",
+    },
+    back: {
+      fr: "subjectif",
+      ru: "субъективный",
+      frSentence: "Ce jugement est <span class=\"verb-red\">subjectif</span>.",
+      ruSentence: "Это суждение субъективно.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "authentique",
+      ru: "подлинный / настоящий",
+      frSentence: "Ce tableau est <span class=\"verb-red\">authentique</span>.",
+      ruSentence: "Эта картина подлинная.",
+    },
+    back: {
+      fr: "factice",
+      ru: "поддельный / фальшивый",
+      frSentence: "Ces fleurs sont <span class=\"verb-red\">factices</span>.",
+      ruSentence: "Эти цветы искусственные.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "cohérent",
+      ru: "последовательный / связный",
+      frSentence: "Son récit est tout à fait <span class=\"verb-red\">cohérent</span>.",
+      ruSentence: "Его рассказ вполне последователен.",
+    },
+    back: {
+      fr: "incohérent",
+      ru: "непоследовательный / противоречивый",
+      frSentence: "Ses propos sont <span class=\"verb-red\">incohérents</span>.",
+      ruSentence: "Его слова противоречивы.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "accessible",
+      ru: "доступный",
+      frSentence: "Ce livre est <span class=\"verb-red\">accessible</span> à tous.",
+      ruSentence: "Эта книга доступна всем.",
+    },
+    back: {
+      fr: "inaccessible",
+      ru: "недоступный",
+      frSentence: "Le sommet reste <span class=\"verb-red\">inaccessible</span>.",
+      ruSentence: "Вершина остаётся недоступной.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "prévisible",
+      ru: "предсказуемый",
+      frSentence: "La fin du film est <span class=\"verb-red\">prévisible</span>.",
+      ruSentence: "Финал фильма предсказуем.",
+    },
+    back: {
+      fr: "imprévisible",
+      ru: "непредсказуемый",
+      frSentence: "La météo est <span class=\"verb-red\">imprévisible</span>.",
+      ruSentence: "Погода непредсказуема.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "soluble",
+      ru: "растворимый",
+      frSentence: "Le sel est <span class=\"verb-red\">soluble</span> dans l'eau.",
+      ruSentence: "Соль растворима в воде.",
+    },
+    back: {
+      fr: "insoluble",
+      ru: "нерастворимый",
+      frSentence: "L'huile est <span class=\"verb-red\">insoluble</span> dans l'eau.",
+      ruSentence: "Масло нерастворимо в воде.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "tangible",
+      ru: "осязаемый / реальный",
+      frSentence: "Nous avons des preuves <span class=\"verb-red\">tangibles</span>.",
+      ruSentence: "У нас есть осязаемые доказательства.",
+    },
+    back: {
+      fr: "intangible",
+      ru: "неосязаемый",
+      frSentence: "La confiance est un bien <span class=\"verb-red\">intangible</span>.",
+      ruSentence: "Доверие — неосязаемое благо.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "vertical",
+      ru: "вертикальный",
+      frSentence: "Tracez un trait <span class=\"verb-red\">vertical</span>.",
+      ruSentence: "Проведите вертикальную черту.",
+    },
+    back: {
+      fr: "horizontal",
+      ru: "горизонтальный",
+      frSentence: "L'horizon est une ligne <span class=\"verb-red\">horizontale</span>.",
+      ruSentence: "Горизонт — это горизонтальная линия.",
+    },
+  },
+  {
+    level: "B2",
+    front: {
+      fr: "abondant",
+      ru: "обильный / богатый",
+      frSentence: "La récolte est <span class=\"verb-red\">abondante</span>.",
+      ruSentence: "Урожай обильный.",
+    },
+    back: {
+      fr: "limité",
+      ru: "скудный / ограниченный",
+      frSentence: "Les ressources sont <span class=\"verb-red\">limitées</span>.",
+      ruSentence: "Ресурсы ограничены.",
     },
   },
 ];
